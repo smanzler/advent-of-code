@@ -7,7 +7,7 @@ for (const n of numbers) {
   counts.set(n, (counts.get(n) ?? 0) + 1)
 }
 
-const sorted = [...counts].sort((a, b) => b[1] - a[1])
+const sorted = [...counts].sort((a, b) => a[1] - b[1])
 
 const val = sorted.slice(0, 3).reduce((acc, [n]) => acc * n, 1)
 
