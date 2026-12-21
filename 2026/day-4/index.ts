@@ -1,6 +1,6 @@
 import { readFileSync } from "fs";
 
-const barcodes = readFileSync("input.txt", "utf-8").trim().split("\n");
+const barcode = readFileSync("input.txt", "utf-8").trim().split("\n").join("");
 const UNKNOWN = "?"
 
 let count = 0
@@ -25,10 +25,8 @@ function shortestCode(barcode: string): number {
   return barcode.length
 }
 
-for (const barcode of barcodes) {
-  const shortest = shortestCode(barcode)
+const shortest = shortestCode(barcode)
 
-  count += shortest
-}
+count += shortest
 
 console.log(count);
